@@ -1,0 +1,5 @@
+,Before Cleaning,After Cleaning
+Missing Values,866.0,0.0
+Duplicate Rows,0.0,0.0
+Total Rows,891.0,891.0
+Data Type Accuracy (%),90.91,100.0
